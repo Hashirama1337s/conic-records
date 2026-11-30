@@ -14,13 +14,19 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth quartic surfaces contain conics: ellipses, parabolas and hyperbolas lying entirely inside the surface. In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800 conics. He also listed many surfaces that come close, but only as lattice data: a table of how their conics meet one another, with no equation.
+**The big question.** A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth ones contain **conics**: ellipses, parabolas and hyperbolas lying entirely inside the surface. How many can one surface hold, and how many can be real curves you could draw? In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800, and his results put the most real conics a real quartic can hold between 656 and 718.
 
-One of those surfaces, with 656 conics, is the real record: all 656 conics are real curves that you could draw, the most known on any real quartic. Degtyarev's theorem leaves the true real maximum somewhere between 656 and 718. For most of his surfaces no equation was known (none found at our search floor, 20-21 November 2026). In 1994 Barth and Bauer had proved that quartics with 16 disjoint conics exist, and wrote that they did not find their equations.
+**The picture.** Degtyarev's record surfaces came as floor plans without street addresses. His tables (**lattice data**) list the rooms (the conics) and which rooms connect (how the conics meet one another); that is enough to prove the building exists, but with no equation nobody could walk in. We found addresses for six of the buildings, walked in, wrote down every room exactly and proved no room is hidden. **Where the picture breaks.** A surface has no single address: any change of coordinates gives another equation for the same surface. And for the 664 surface our equation matches Degtyarev's plan by summary numbers, not room by room.
 
-We turned six of these lattice patterns into equations (for the 736 and 640 surfaces the parameter value was already in print as a special point of the Dwork family; what is new there is the identification with the surface, its conics and the certificates), for surfaces with 656, 664, 704, 736, 660 and 640 conics. For each one we wrote down every conic exactly, checked every conic identity in two independent computer algebra systems, and proved that no further conic hides anywhere. Two of the six, with 704 and 640 conics, are Barth-Bauer quartics.
+**The surprise.** One plan, with 656 conics, is the real record: all 656 are real curves with real points, the most known on any real quartic. Its address is in Goursat's family of surfaces from 1887, at the one point where three special curves meet on the family's two-dial map of settings. The surfaces, their tables and the bounds are Degtyarev's. In 1994 Barth and Bauer proved that quartics with 16 disjoint conics exist, and wrote that they did not find their equations.
 
-**A picture.** Degtyarev's tables are like a floor plan that proves a building exists and says what rooms it has, but gives no street address. We found an address (an equation) for six of the buildings, walked in, and counted every room. **Where the picture breaks.** A surface has no single address: any change of coordinates gives another equation for the same surface. And for the 664 surface, the match between our equation and Degtyarev's floor plan is by summary numbers, not room by room.
+**What was missing.** For most of Degtyarev's surfaces no equation was known (none found at our search floor, 20-21 November 2026).
+
+**Where we are.** Equations for six surfaces, with 656, 664, 704, 736, 660 and 640 conics; the 704 and 640 ones are Barth-Bauer quartics. For 736 and 640 the parameter value was already in print; new there is the identification with the surface, its conics and the certificates. For each surface every conic is written down exactly, every conic identity is checked in two independent computer algebra systems, and the count is proved exact. AI-assisted, not peer reviewed; one sealed test failed on its control and is kept on the scorecard; full limits below.
+
+**Why it matters.** An existence proof says a record surface is out there; an equation hands it to anyone who wants to compute with it, draw it or test it.
+
+**If you want to build on this.** Re-check the exact 656 count with PARI/GP: from `code/`, run `bash stage.sh`, then in `656/` run `bash run_gp.sh lattice.gp` and compare with `lattice.out` (rank 20, exactly 656 conic classes, no lines).
 
 ## Start here
 
