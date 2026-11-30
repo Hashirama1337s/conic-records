@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0
 
-**Read** [PAPER.md](PAPER.md) · **Explore** [the 656 conics in 3-D](https://hashirama1337s.github.io/y56-atlas/viewer/) (the "656 conics" tab of the live viewer) · **Re-run** [code/README.md](code/README.md) · **Check** [CORRECTIONS.md](CORRECTIONS.md) and the sealed files in [bars/](bars/)
+**Read** [PAPER.md](PAPER.md) · **PDF** [paper.pdf](paper.pdf) · **Explore** [the 656 conics in 3-D](https://hashirama1337s.github.io/y56-atlas/viewer/) (the "656 conics" tab of the live viewer) · **Re-run** [code/README.md](code/README.md) · **Check** [CORRECTIONS.md](CORRECTIONS.md) and the sealed files in [bars/](bars/)
 
 ![Bar chart: exact conic counts of the six surfaces (656, 664, 704, 736, 660, 640) and the most real conics with real points on a computed real form: all 656 for the 656 surface, 36, 40, 28 and 44 for four others, the 704 surface untested; a dashed line marks the ceiling of 800](figures/conic-counts.svg)
 

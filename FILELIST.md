@@ -297,6 +297,7 @@ Every file in this package: what it is for, where it came from in the working fo
 | `data/README.md` | what each data file is | new | new |
 | `data/family/nsgen.gp` | data | `familymap/runs/nsgen.gp` | no |
 | `data/family/tgen.gp` | data | `familymap/runs/tgen.gp` | no |
+| `paper.pdf` | the paper typeset as a PDF (title page, maths, figures); made from the Markdown by tools/make_pdf.py | new | new |
 | `references/PRIOR-ART-660-640.md` | document | `gate/PRIOR-ART-660-640.md` | yes |
 | `references/PRIOR-ART-656-EQ.md` | prior-art report | `gate/PRIOR-ART-656-EQ.md` | yes |
 | `references/PRIOR-ART-664-704.md` | prior-art report | `gate/PRIOR-ART-664-704.md` | yes |
@@ -311,5 +312,6 @@ Every file in this package: what it is for, where it came from in the working fo
 | `scores/score_704.sh` | scoring script of a sealed test | `score_704.sh` | no |
 | `scores/score_736.sh` | scoring script of a sealed test | `score_736.sh` | no |
 | `scores/score_660_640.sh` | scoring script of a sealed test | `score_660_640.sh` | no |
+| `tools/make_pdf.py` | typesets the paper as paper.pdf (Markdown, KaTeX, print to PDF) | new | new |
 
 Written with AI assistance.
