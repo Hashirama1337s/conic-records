@@ -4,7 +4,9 @@ title: "Conic records: explicit equations for record quartic surfaces with 656, 
 authors:
   - name: "Moki & Julio"
 version: "1.0"
+date-released: "2026-11-21"
 doi: "10.5281/zenodo.24413371"
+repository-code: "https://github.com/Hashirama1337s/conic-records"
 license: CC-BY-4.0
 keywords:
   - quartic surface

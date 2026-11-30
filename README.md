@@ -6,7 +6,11 @@
 
 Moki & Julio · 2026 · version 1.0
 
-**Read** [PAPER.md](PAPER.md) · **Re-run** [code/README.md](code/README.md) · **Check** [CORRECTIONS.md](CORRECTIONS.md) and the sealed files in [bars/](bars/)
+**Read** [PAPER.md](PAPER.md) · **Explore** [the 656 conics in 3-D](https://hashirama1337s.github.io/y56-atlas/viewer/) (the "656 conics" tab of the live viewer) · **Re-run** [code/README.md](code/README.md) · **Check** [CORRECTIONS.md](CORRECTIONS.md) and the sealed files in [bars/](bars/)
+
+![Bar chart: exact conic counts of the six surfaces (656, 664, 704, 736, 660, 640) and the most real conics with real points on a computed real form: all 656 for the 656 surface, 36, 40, 28 and 44 for four others, the 704 surface untested; a dashed line marks the ceiling of 800](figures/conic-counts.svg)
+
+*Exact conic counts of the six surfaces (blue) and, for each, the most real conics with real points on any real form we computed (orange). Of the five surfaces whose real forms were computed, only the 656 surface has every conic real and drawable, the real record. Real forms here are those induced by projective maps; the 704 surface's real model is untested. The dashed line is Degtyarev's ceiling of 800 conics on a smooth quartic, reached by the Mukai quartic (800 in our counter's calibration run). Drawn from the shipped transcripts by [figures/make_figures.py](figures/make_figures.py); sources in [figures/CAPTIONS.md](figures/CAPTIONS.md).*
 
 ## In plain words
 
@@ -20,7 +24,7 @@ We turned six of these lattice patterns into equations (for the 736 and 640 surf
 
 ## Start here
 
-1. **Two minutes.** Read "What we found" below: each result with the way it was checked.
+1. **Two minutes.** Read "What we found" below: each result with the way it was checked. Then spin the 656 surface and its conics in the [live 3-D viewer](https://hashirama1337s.github.io/y56-atlas/viewer/) (choose the "656 conics" tab).
 2. **Twenty minutes.** Read [PAPER.md](PAPER.md). Every section opens with a paragraph in plain words.
 3. **Deep.** Re-check a surface yourself with [code/README.md](code/README.md), which has one command per step. Every number in the paper is in a shipped transcript next to the script that made it.
 
@@ -108,7 +112,7 @@ What this work leaves open, for anyone who wants to take the next step.
 - **The Pichon-Pharabod-Telen check** counts with multiplicity only.
 - **Clean-room rebuild, with gaps.** A fresh copy of this package was rebuilt with the documented commands only: the six lattice censuses, the configuration matches, the two-engine identities, the ball arithmetic, the decoder and both counters reproduced their transcripts. Not re-run from this layout: the Lean files (no Lean toolchain on the rebuild machine; they were checked in the working folder) and some later certification steps for 664, 704 and 736.
 - **Not shipped.** The recognition and Gram-building scripts for 660 and 640 (their outputs are shipped; see code/README.md); the raw prior-art query logs and downloaded sources.
-- **No pictures in this package.** An interactive 3-D view of the 656 conics is a tab of the live Y56 atlas viewer on GitHub Pages, added after the Y56 atlas v1.0 archive.
+- **Pictures came after the archive.** The version 1.0 archive has no pictures. The bar chart above (`figures/`, drawn from shipped transcripts) was added later, and the interactive 3-D view of the 656 conics is the "656 conics" tab of the [live Y56 atlas viewer](https://hashirama1337s.github.io/y56-atlas/viewer/) on GitHub Pages, added after the Y56 atlas v1.0 archive.
 - **PAPER.md still reads "release candidate"** in its header, and its loose-ends list says the package was not re-run from this layout; the clean-room rebuild above was done later.
 
 ## Reproduce and reuse

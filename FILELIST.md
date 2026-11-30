@@ -6,10 +6,11 @@ Moki & Julio (AI-assisted) · version 1.0
 
 Every file in this package: what it is for, where it came from in the working folder, and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written for this release ("new").
 
-293 files.
+301 files.
 
 | file | purpose | source | sanitised |
 |---|---|---|---|
+| `.zenodo.json` | archive metadata for Zenodo (added after the version 1.0 archive) | new | new |
 | `CITATION.cff` | citation metadata | new | new |
 | `CORRECTIONS.md` | our corrections and two literature corrections | new | new |
 | `FILELIST.md` | this list | new | new |
@@ -23,6 +24,9 @@ Every file in this package: what it is for, where it came from in the working fo
 | `brand/doi.svg` | badge image | `new` | new |
 | `brand/lab.svg` | badge image | `new` | new |
 | `brand/licence.svg` | badge image | `new` | new |
+| `figures/CAPTIONS.md` | caption, alt text and data sources of the figure (added after the version 1.0 archive) | new | new |
+| `figures/conic-counts.svg` | hero figure: exact conic counts and real conics of the six surfaces (added after the version 1.0 archive) | new | new |
+| `figures/make_figures.py` | draws the figure from shipped transcripts (added after the version 1.0 archive) | new | new |
 | `bars/AMENDMENT-656-COUNTa.md` | sealed bar (byte-identical to the sealed file) | `AMENDMENT-656-COUNTa.md` | no |
 | `bars/BAR-656-COUNT.md` | sealed bar (byte-identical to the sealed file) | `BAR-656-COUNT.md` | no |
 | `bars/BAR-656-POINT.md` | sealed bar (byte-identical to the sealed file) | `BAR-656-POINT.md` | yes |

@@ -1,0 +1,44 @@
+{
+  "title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "<p><b>In plain words.</b> A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth quartic surfaces contain conics: ellipses, parabolas and hyperbolas lying entirely inside the surface. In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800 conics and listed many surfaces that come close, but only as lattice data, with no equation. Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656 conics are all real, the most known on any real quartic.</p>\n<p><b>For specialists.</b> Explicit equations, with exact conic counts, for six of Degtyarev's record configurations: the real record E w^4 - E q w^2 + q^2 + t p4 = 0 over the cubic field of discriminant -244 (exactly 656 conics, all real with real points), a member of the W(D4) net with 664 conics over Q(sqrt(-5)), the 704-conic Barth-Bauer quartic, the 736-conic quartic -x^4 + y^4 + z^4 + 9w^4 + 6xyzw = 0 (a Dwork CM point), the 660-conic member of the Hashimoto pencil, and the 640-conic Barth-Bauer quartic (another Dwork CM point). For each surface every conic is written out exactly over a number field, the identities are checked in PARI/GP and Singular, the intersection Gram matrix is computed exactly or with certified ball arithmetic, and a lattice census on that Gram proves the count is exact. Sealed (pre-registered) tests, all transcripts and the re-check scripts are included; one sealed test, BAR-656-POINT, is reported FAILED overall: its target predictions held, but a control point predicted at 512 conics gave 560. The surfaces' existence, lattices and bounds are Degtyarev's; the families are classical or published and are credited. Text and data CC BY 4.0; code MIT.</p>\n<p><b>Links.</b> Repository, with a plain-language guide: <a href=\"https://github.com/Hashirama1337s/conic-records\">github.com/Hashirama1337s/conic-records</a>. The 656 conics in 3-D: <a href=\"https://hashirama1337s.github.io/y56-atlas/viewer/\">the live Y56 atlas viewer</a> (\"656 conics\" tab). Sister project: <a href=\"https://doi.org/10.5281/zenodo.24406738\">the Y56 atlas</a>. All projects: <a href=\"https://github.com/Hashirama1337s\">the Moki &amp; Julio lab map</a>.</p>\n<p><i>Prepared with AI assistance; what was checked, and by what, is stated in the repository.</i></p>",
+  "creators": [
+    {
+      "name": "Moki & Julio"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "quartic surface",
+    "K3 surface",
+    "conics on surfaces",
+    "real algebraic geometry",
+    "Neron-Severi lattice",
+    "Noether-Lefschetz locus",
+    "Barth-Bauer quartic",
+    "Goursat surface",
+    "Dwork pencil",
+    "certified computation",
+    "computer algebra",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24406738",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2407.00493",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2108.11181",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

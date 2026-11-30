@@ -20,8 +20,9 @@ What "the Software" covers in this repository: every program file and program in
   - code/656/, code/664/, code/704/, code/736/, code/660-640/ (PARI/GP, Singular and GAP inputs, Python, shell scripts),
   - code/family/ and code/mirror/ (PARI/GP and Singular inputs, shell scripts),
   - code/lean/ (the .lean files, mklean.py, dump.gp),
-  - code/stage.sh.
+  - code/stage.sh,
+  - figures/make_figures.py (Python; added after the version 1.0 archive).
 
 Everything else in this repository (the documents README.md, PAPER.md, CORRECTIONS.md, PATCHES.md, FILELIST.md and the
-other .md files, the sealed bars in bars/, the prior-art report in references/, the data in data/, and the program transcripts (.out, .log files) under code/)
+other .md files, the sealed bars in bars/, the prior-art report in references/, the data in data/, the figure in figures/ (.svg), and the program transcripts (.out, .log files) under code/)
 is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): see LICENSE.
