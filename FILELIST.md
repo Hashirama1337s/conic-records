@@ -6,7 +6,7 @@ Moki & Julio (AI-assisted) · version 1.0
 
 Every file in this package: what it is for, where it came from in the working folder, and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written for this release ("new").
 
-301 files.
+303 files.
 
 | file | purpose | source | sanitised |
 |---|---|---|---|
@@ -20,6 +20,8 @@ Every file in this package: what it is for, where it came from in the working fo
 | `PAPER.md` | the write-up | new | new |
 | `PATCHES.md` | every change made to a copied file | new | new |
 | `README.md` | front page | new | new |
+| `SCORECARD.md` | the sealed tests as a table, generated from the lab ledger | new | new |
+| `SCORECARD.svg` | the same table as a picture, shown on the front page | new | new |
 | `TECHNICAL.md` | the previous front page, kept word for word (technical detail) | new | new |
 | `brand/doi.svg` | badge image | `new` | new |
 | `brand/lab.svg` | badge image | `new` | new |

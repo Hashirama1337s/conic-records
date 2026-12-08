@@ -71,6 +71,8 @@ How the 656 surface was found: in Goursat's family, eight curves in the dial pla
 
 Every count below was predicted in a sealed file (written and hashed before the run, in [bars/](bars/)) and scored without moving the goalposts. `HOLD`: all predictions passed. `FAILED`: at least one prediction failed (kept and reported, never re-scored).
 
+![Scorecard: of six sealed tests, five held and one failed, with none void](SCORECARD.svg)
+
 | sealed test | seal id | verdict | what it tested |
 |---|---|---|---|
 | BAR-656-COUNT (+ amendment) | d9712307b9 (amendment ba6da1440e) | `HOLD` 5/5 | the conic counter, calibrated before it touched any target: random quartic 0, Mukai quartic 800, two generic family members 392 each, 56 conics through the special point, two charts and a second engine agree |
