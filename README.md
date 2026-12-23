@@ -1,6 +1,6 @@
 # Six record surfaces packed with conics, written down exactly
 
-**Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656 conics are all real, the most known on any real quartic.**
+**Degtyarev proved that these record surfaces exist, from tables of whole numbers alone. We wrote down equations for six of them and proved their exact conic counts. One carries 656 conics, all of them real: the most real conics known on any smooth quartic.**
 
 ![Surfaces full of conics: Six record surfaces written out as equations, with every conic exact. 656 real conics, all real: most known on a smooth quartic.](brand/header.svg)
 
@@ -14,7 +14,36 @@ Moki & Julio · 2026 · version 1.0
 
 *Exact conic counts of the six surfaces (blue) and, for each, the most real conics with real points on any real form we computed (orange). Of the five surfaces whose real forms were computed, only the 656 surface has every conic real and drawable, the real record. Real forms here are those induced by projective maps; the 704 surface's real model is untested. The dashed line is Degtyarev's ceiling of 800 conics on a smooth quartic, reached by the Mukai quartic (800 in our counter's calibration run). Drawn from the shipped transcripts by [figures/make_figures.py](figures/make_figures.py); sources in [figures/CAPTIONS.md](figures/CAPTIONS.md).*
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | Equations for six record surfaces with 640 to 736 conics, every conic written down exactly. |
+| **How sure we are** | Every count is proved exactly. The surfaces' existence and the bounds are Degtyarev's. Not yet reviewed by a human expert. |
+| **Still open** | Whether another smooth real quartic holds more than 656 real conics. The proved limit is 718. |
+
 ## In plain words
+
+**The question.** Take all points in space that satisfy one equation of degree 4. Some of these surfaces contain conics: whole ellipses, parabolas or hyperbolas lying inside them. How many can one smooth surface hold, and how many can be real curves you could draw?
+
+**The analogy.** Degtyarev's record surfaces came as floor plans without street addresses. The plans list every room and how the rooms connect, so the building must exist. But without an address, nobody could walk in. We found addresses for six buildings and wrote down every room.
+
+**The surprise.** One plan, with 656 conics, is the real record so far: every one of them is a curve you could draw.
+
+**What nobody knew.** For most of Degtyarev's surfaces, we found no equation in print. For two of our six, the equation's key number was already published.
+
+**Where we are.** Every count is proved. Of six sealed tests, five held. One failed: its target of 656 was right, but a control we predicted at 512 came out at 560; we found the reason afterwards.
+
+**Why it matters.** A proof says the surface is out there. An equation lets anyone draw it, test it and compute with it.
+
+**Magic-trick line.** A surface known only from a table of numbers now has an equation you can type in.
+
+**Ceiling line.** We do not show that 656 is the most possible, and for one surface the match to Degtyarev's plan is by summary numbers only.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656 conics are all real, the most known on any real quartic.
 
 **The question.** A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4.
 Some smooth ones contain **conics**: ellipses, parabolas and hyperbolas lying entirely inside the surface. How many
@@ -51,6 +80,8 @@ its conics are real curves you can draw and spin in 3-D.
 
 **Ceiling line.** Nothing here decides whether some other real quartic holds more than 656 real conics: Degtyarev's
 bound leaves room up to 718. The existence of these surfaces is his, and the 704 surface's real model is untested.
+
+</details>
 
 If you want to build on this, re-check the exact 656 count with PARI/GP: from `code/`, run `bash stage.sh`, then in
 `656/` run `bash run_gp.sh lattice.gp` and compare with `lattice.out` (rank 20, exactly 656 conic classes, no lines).
