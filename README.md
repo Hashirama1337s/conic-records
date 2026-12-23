@@ -2,6 +2,8 @@
 
 **Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656 conics are all real, the most known on any real quartic.**
 
+![Surfaces full of conics: Six record surfaces written out as equations, with every conic exact. 656 real conics, all real: most known on a smooth quartic.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24413371](brand/doi.svg)](https://doi.org/10.5281/zenodo.24413371) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0
